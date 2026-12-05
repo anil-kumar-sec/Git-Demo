@@ -1,4 +1,4 @@
-"This is my first git file to be commit"  
-A second line was added.  
-A third line was added.  
+"This is my first git file to be commit" 
+Added second line. 
+3rd line added.
 
